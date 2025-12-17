@@ -1,0 +1,41 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "MyAppUsingPackage/1.0.0": {
+        "dependencies": {
+          "MyNugetLib": "1.0.0"
+        },
+        "runtime": {
+          "MyAppUsingPackage.dll": {}
+        }
+      },
+      "MyNugetLib/1.0.0": {
+        "runtime": {
+          "lib/net8.0/MyNugetLib.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MyAppUsingPackage/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "MyNugetLib/1.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-a+qoSCG2+KrN4L0gRB62i6SvKhd22ki4dLGVfLXnHjWTUMlJClu6VakFeIxE8F8z+H/a809p9n3Ei/IOQNOD3A==",
+      "path": "mynugetlib/1.0.0",
+      "hashPath": "mynugetlib.1.0.0.nupkg.sha512"
+    }
+  }
+}

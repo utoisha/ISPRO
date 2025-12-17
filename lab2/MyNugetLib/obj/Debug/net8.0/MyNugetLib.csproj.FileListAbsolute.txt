@@ -1,0 +1,22 @@
+C:\Users\Рабочий\Desktop\MyNugetLib\bin\Debug\net8.0\MyNugetLib.deps.json
+C:\Users\Рабочий\Desktop\MyNugetLib\bin\Debug\net8.0\MyNugetLib.dll
+C:\Users\Рабочий\Desktop\MyNugetLib\bin\Debug\net8.0\MyNugetLib.pdb
+C:\Users\Рабочий\Desktop\MyNugetLib\obj\Debug\net8.0\MyNugetLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Рабочий\Desktop\MyNugetLib\obj\Debug\net8.0\MyNugetLib.AssemblyInfoInputs.cache
+C:\Users\Рабочий\Desktop\MyNugetLib\obj\Debug\net8.0\MyNugetLib.AssemblyInfo.cs
+C:\Users\Рабочий\Desktop\MyNugetLib\obj\Debug\net8.0\MyNugetLib.csproj.CoreCompileInputs.cache
+C:\Users\Рабочий\Desktop\MyNugetLib\obj\Debug\net8.0\MyNugetLib.dll
+C:\Users\Рабочий\Desktop\MyNugetLib\obj\Debug\net8.0\refint\MyNugetLib.dll
+C:\Users\Рабочий\Desktop\MyNugetLib\obj\Debug\net8.0\MyNugetLib.pdb
+C:\Users\Рабочий\Desktop\MyNugetLib\obj\Debug\net8.0\ref\MyNugetLib.dll
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyNugetLib\bin\Debug\net8.0\MyNugetLib.deps.json
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyNugetLib\bin\Debug\net8.0\MyNugetLib.dll
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyNugetLib\bin\Debug\net8.0\MyNugetLib.pdb
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyNugetLib\obj\Debug\net8.0\MyNugetLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyNugetLib\obj\Debug\net8.0\MyNugetLib.AssemblyInfoInputs.cache
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyNugetLib\obj\Debug\net8.0\MyNugetLib.AssemblyInfo.cs
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyNugetLib\obj\Debug\net8.0\MyNugetLib.csproj.CoreCompileInputs.cache
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyNugetLib\obj\Debug\net8.0\MyNugetLib.dll
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyNugetLib\obj\Debug\net8.0\refint\MyNugetLib.dll
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyNugetLib\obj\Debug\net8.0\MyNugetLib.pdb
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyNugetLib\obj\Debug\net8.0\ref\MyNugetLib.dll

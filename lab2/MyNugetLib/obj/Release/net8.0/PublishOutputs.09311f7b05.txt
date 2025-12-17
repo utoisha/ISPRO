@@ -1,0 +1,3 @@
+C:\Users\Рабочий\Desktop\MyNugetLib\bin\Release\net8.0\publish\MyNugetLib.dll
+C:\Users\Рабочий\Desktop\MyNugetLib\bin\Release\net8.0\publish\MyNugetLib.deps.json
+C:\Users\Рабочий\Desktop\MyNugetLib\bin\Release\net8.0\publish\MyNugetLib.pdb

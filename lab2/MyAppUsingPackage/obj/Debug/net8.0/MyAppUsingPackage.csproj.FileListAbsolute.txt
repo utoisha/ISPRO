@@ -1,0 +1,34 @@
+C:\Users\Рабочий\Desktop\MyAppUsingPackage\bin\Debug\net8.0\MyAppUsingPackage.exe
+C:\Users\Рабочий\Desktop\MyAppUsingPackage\bin\Debug\net8.0\MyAppUsingPackage.deps.json
+C:\Users\Рабочий\Desktop\MyAppUsingPackage\bin\Debug\net8.0\MyAppUsingPackage.runtimeconfig.json
+C:\Users\Рабочий\Desktop\MyAppUsingPackage\bin\Debug\net8.0\MyAppUsingPackage.dll
+C:\Users\Рабочий\Desktop\MyAppUsingPackage\bin\Debug\net8.0\MyAppUsingPackage.pdb
+C:\Users\Рабочий\Desktop\MyAppUsingPackage\bin\Debug\net8.0\MyNugetLib.dll
+C:\Users\Рабочий\Desktop\MyAppUsingPackage\obj\Debug\net8.0\MyAppUsingPackage.csproj.AssemblyReference.cache
+C:\Users\Рабочий\Desktop\MyAppUsingPackage\obj\Debug\net8.0\MyAppUsingPackage.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Рабочий\Desktop\MyAppUsingPackage\obj\Debug\net8.0\MyAppUsingPackage.AssemblyInfoInputs.cache
+C:\Users\Рабочий\Desktop\MyAppUsingPackage\obj\Debug\net8.0\MyAppUsingPackage.AssemblyInfo.cs
+C:\Users\Рабочий\Desktop\MyAppUsingPackage\obj\Debug\net8.0\MyAppUsingPackage.csproj.CoreCompileInputs.cache
+C:\Users\Рабочий\Desktop\MyAppUsingPackage\obj\Debug\net8.0\MyAppUsi.06B08AE6.Up2Date
+C:\Users\Рабочий\Desktop\MyAppUsingPackage\obj\Debug\net8.0\MyAppUsingPackage.dll
+C:\Users\Рабочий\Desktop\MyAppUsingPackage\obj\Debug\net8.0\refint\MyAppUsingPackage.dll
+C:\Users\Рабочий\Desktop\MyAppUsingPackage\obj\Debug\net8.0\MyAppUsingPackage.pdb
+C:\Users\Рабочий\Desktop\MyAppUsingPackage\obj\Debug\net8.0\MyAppUsingPackage.genruntimeconfig.cache
+C:\Users\Рабочий\Desktop\MyAppUsingPackage\obj\Debug\net8.0\ref\MyAppUsingPackage.dll
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyAppUsingPackage\bin\Debug\net8.0\MyAppUsingPackage.exe
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyAppUsingPackage\bin\Debug\net8.0\MyAppUsingPackage.deps.json
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyAppUsingPackage\bin\Debug\net8.0\MyAppUsingPackage.runtimeconfig.json
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyAppUsingPackage\bin\Debug\net8.0\MyAppUsingPackage.dll
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyAppUsingPackage\bin\Debug\net8.0\MyAppUsingPackage.pdb
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyAppUsingPackage\bin\Debug\net8.0\MyNugetLib.dll
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyAppUsingPackage\obj\Debug\net8.0\MyAppUsingPackage.csproj.AssemblyReference.cache
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyAppUsingPackage\obj\Debug\net8.0\MyAppUsingPackage.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyAppUsingPackage\obj\Debug\net8.0\MyAppUsingPackage.AssemblyInfoInputs.cache
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyAppUsingPackage\obj\Debug\net8.0\MyAppUsingPackage.AssemblyInfo.cs
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyAppUsingPackage\obj\Debug\net8.0\MyAppUsingPackage.csproj.CoreCompileInputs.cache
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyAppUsingPackage\obj\Debug\net8.0\MyAppUsi.06B08AE6.Up2Date
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyAppUsingPackage\obj\Debug\net8.0\MyAppUsingPackage.dll
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyAppUsingPackage\obj\Debug\net8.0\refint\MyAppUsingPackage.dll
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyAppUsingPackage\obj\Debug\net8.0\MyAppUsingPackage.pdb
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyAppUsingPackage\obj\Debug\net8.0\MyAppUsingPackage.genruntimeconfig.cache
+C:\Users\Рабочий\Desktop\Лабораторная работа №3\MyAppUsingPackage\obj\Debug\net8.0\ref\MyAppUsingPackage.dll

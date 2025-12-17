@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "sBlox+d6RZI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Рабочий\\Desktop\\Лабораторная работа №3\\MyAppUsingPackage\\MyAppUsingPackage.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Рабочий\\.nuget\\packages\\mynugetlib\\1.0.0\\mynugetlib.1.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
